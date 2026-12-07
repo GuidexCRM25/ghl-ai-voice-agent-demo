@@ -49,13 +49,6 @@ D -- No --> F[Follow-up sequence]:::g
 classDef g fill:#0b1f3a,stroke:#FF7A59,color:#fff;
 ```
 
-## 📸 Inside the build
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/59031523-64c0-40da-b2f1-a62527532e26" width="49%" alt="Screenshot 1">
-<img src="https://github.com/user-attachments/assets/9fb4fef8-567b-42de-9f9c-8a6b3974d7d2" width="49%" alt="Screenshot 2">
-</p>
-
 ## 🚀 Results
 
 - ✅ Faster lead engagement
