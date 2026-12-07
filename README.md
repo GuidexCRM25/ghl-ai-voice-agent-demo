@@ -1,123 +1,81 @@
-# 🚀 GHL AI Lead Management System Demo
+<div align="center">
 
-### GoHighLevel CRM + AI Voice Agent + Lead Automation
+<a href="https://guidexcrm.com"><img src="https://img.shields.io/badge/GuidexCRM-Solutions-0b1f3a?style=for-the-badge" alt="GuidexCRM Solutions"></a>
 
-This repository showcases a working demo of a **lead management and qualification system built using GoHighLevel (GHL) and AI automation**.
+# GoHighLevel + AI Voice Agent: Lead Management Demo
 
----
+**A working demo: capture, call, qualify and book, without manual effort**
 
-## 🎥 Demo Video
+![GoHighLevel](https://img.shields.io/badge/GoHighLevel-1E88E5?style=flat-square) ![AI Voice Agent](https://img.shields.io/badge/AI%20Voice%20Agent-111827?style=flat-square)
 
-👉 Watch here: https://drive.google.com/file/d/1VA0x9GP4boEFksq0ysoWwodFZ7VcNjmx/view?usp=drive_link
+</div>
 
----
+| 📋 Project snapshot | |
+|---|---|
+| **Platform** | GoHighLevel + AI voice agent |
+| **Type** | Live demo build |
+| **Use cases** | Agencies, real estate, healthcare, service businesses |
 
-## 📌 Overview
+[![Watch the demo](https://img.shields.io/badge/Watch%20the%20demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://drive.google.com/file/d/1VA0x9GP4boEFksq0ysoWwodFZ7VcNjmx/view?usp=drive_link)
 
-This system demonstrates how businesses can:
+## 🚧 The challenge
 
-- Capture leads from multiple sources  
-- Automatically store and manage them in CRM  
-- Engage leads using AI-powered voice calling  
-- Qualify prospects without manual effort  
-- Improve visibility and follow-up processes  
+- Leads arrive from many sources and go cold before anyone calls
+- Qualification eats up rep time
+- Follow-ups depend on someone remembering
 
----
+## ⚙️ What we built
 
-## ⚙️ System Components
+**Lead capture**
+- Website forms, landing pages, social lead magnets
 
-### 1. Lead Capture
-- Website forms  
-- Landing pages  
-- Social media lead magnets  
+**CRM (GoHighLevel)**
+- Centralised database, pipeline tracking, segmentation
 
----
+**AI voice agent**
+- Outbound calling with NLP conversations
+- Qualification questions and outcome logging
 
-### 2. CRM (GoHighLevel)
-- Centralized lead database  
-- Pipeline tracking  
-- Lead segmentation  
+**Automation**
+- Routing, follow-ups, notifications, booking
 
----
+## 🔄 How it flows
 
-### 3. AI Voice Agent
-- Outbound calling automation  
-- NLP-based conversations  
-- Lead qualification  
+```mermaid
+flowchart LR
+A[Lead source]:::g --> B[GHL CRM]:::g --> C[AI voice agent]:::g --> D{Qualified?}:::g
+D -- Yes --> E[Calendar booking]:::g
+D -- No --> F[Follow-up sequence]:::g
+classDef g fill:#0b1f3a,stroke:#FF7A59,color:#fff;
+```
 
----
+## 📸 Inside the build
 
-### 4. Automation Workflows
-- Lead routing  
-- Follow-ups  
-- Notifications  
+<p align="center">
+<img src="https://github.com/user-attachments/assets/59031523-64c0-40da-b2f1-a62527532e26" width="49%" alt="Screenshot 1">
+<img src="https://github.com/user-attachments/assets/9fb4fef8-567b-42de-9f9c-8a6b3974d7d2" width="49%" alt="Screenshot 2">
+</p>
 
----
+## 🚀 Results
 
-## 🔄 System Flow
-Lead Source → GHL CRM → AI Voice Agent → Qualification → Pipeline → Follow-up → Booking
-
-
----
-
-## 🧠 Key Features
-
-- Centralized lead management  
-- Automated lead qualification  
-- AI-powered outbound calling  
-- Reduced manual effort  
-- Improved response time  
-- Scalable system architecture  
+- ✅ Faster lead engagement
+- ✅ Better lead qualification
+- ✅ Less manual follow-up
+- ✅ Full pipeline visibility
 
 ---
 
-## 📊 Business Impact
+<div align="center">
 
-- Faster lead engagement  
-- Better lead qualification  
-- Reduced manual follow-up  
-- Improved pipeline visibility  
-- No lead leakage across channels  
+### Need a system like this?
 
----
+We build, clean up and automate CRMs for teams in the US, UK, Australia, Europe and India.
 
-## 📸 Screenshots
+[![Book a Strategy Call](https://img.shields.io/badge/Book%20a%20Strategy%20Call-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)](https://guidexcrm.com)
+[![Website](https://img.shields.io/badge/guidexcrm.com-0b1f3a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://guidexcrm.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/guidexcrm-solutions/)
+[![Upwork](https://img.shields.io/badge/Hire%20us%20on%20Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/agencies/guidexcrmsolutions/)
 
+<sub>Built by <a href="https://github.com/GuidexCRM25">GuidexCRM Solutions</a> · Client names are kept confidential</sub>
 
-GHL Dashboard <img width="903" height="393" alt="image" src="https://github.com/user-attachments/assets/59031523-64c0-40da-b2f1-a62527532e26" />
-
-Workflow<img width="890" height="340" alt="image" src="https://github.com/user-attachments/assets/9fb4fef8-567b-42de-9f9c-8a6b3974d7d2" />
-
-
-
----
-
-## 🧰 Tech Stack
-
-- GoHighLevel (GHL)
-- AI Voice Agent (NLP)
-- Automation Workflows
-- CRM Pipelines
-
----
-
-## 🎯 Use Cases
-
-- Agencies  
-- Real Estate  
-- Healthcare  
-- Service Businesses  
-
----
-
-## 🌐 About
-
-Built by **GuidexCRM Solutions**  
-👉 https://guidexcrm.com  
-
----
-
-## 📩 Want a Similar System?
-
-Book a free CRM & automation audit:
-👉 https://guidexcrm.com/contact
+</div>
